@@ -1,5 +1,0 @@
-[service]
-name = "printify-api"
-port = 8126
-env_var_name = "PRINTIFY_API_URL"
-healthcheck_path = "/health"
